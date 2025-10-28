@@ -1,0 +1,10 @@
+Software engineering is the application of engineering principles 
+to the design, development, testing, and maintenance of software. 
+It involves creating software systems and applications that solve
+user problems, and it requires skills in programming, problem-solving,
+and continuous learning to keep up with new technologies. 
+Software engineering is the process of designing, 
+developing, testing, and maintaining computer programs in a
+ structured and efficient way. It’s not just about writing code ,
+  it’s about using engineering principles to make sure the software works well, 
+is easy to use, and can be improved over time.
